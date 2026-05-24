@@ -1,0 +1,5 @@
+# GitHub Pages configuration.
+# Keep the bot's source code out of the published website.
+exclude:
+  - bot
+  - GUIDE-BATSHEVA.md

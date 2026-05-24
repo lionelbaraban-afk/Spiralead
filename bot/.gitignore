@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+# runtime working copy of the site (if it ever lands inside the bot dir)
+spiralead-site/
+spiralead-uploads/
